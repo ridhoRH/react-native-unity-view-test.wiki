@@ -15,3 +15,5 @@ Followed these instructions to get React Native running on my phone: https://rea
 
 Followed instructions here: https://github.com/asmadsen/react-native-unity-view
 
+had to set: C:\Projects\React\react-native-unity-view-test\ReactNativeTest\android\build.gradle
+ minSDK to 19 to match that of Unity (will this have consequences down the line?)
