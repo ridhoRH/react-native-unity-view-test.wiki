@@ -27,17 +27,17 @@
 
 1. React Native has a built-in command line interface, which you can use to generate a new project. You can access it without installing anything globally using npx, which ships with Node.js
 
-(to create a new project)
+* (to create a new project)
 
 `npx react-native init`
 
 2. At this point I plugged my phone in and checked that Android Studio is detecting it. Ran the React Native app to see if it was working.
 
-(to start the server)
+* (to start the server)
 
 `npx react-native start`
 
-(to run on android device)
+* (to run on android device)
 
 `npx react-native run-android`
 
