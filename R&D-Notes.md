@@ -53,7 +53,8 @@ At this point I plugged my phone in and checked that Android Studio is detecting
 │   └── <Your Unity Project>    // Example: UnityProject
 ├── node_modules
 ├── package.json
-└── README.md```
+└── README.md
+```
 
 * Copied Build.cs and XCodePostBuild.cs from react-native-unity-view and placed them in unity/<Your Unity Project>/Assets/Scripts/Editor/
 
