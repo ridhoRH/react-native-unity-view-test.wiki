@@ -65,14 +65,14 @@
 3. Copied Build.cs and XCodePostBuild.cs from react-native-unity-view and placed them in unity/<Your Unity Project>/Assets/Scripts/Editor/
 
 4. Player Settings setup in Unity:
-     * **Android**
+ * **Android**
      * Scripting Backend: IL2CPP
      * Api Compatibility .Net 4.x
      * Target Architectures: ARMv7 / ARM64
      * Auto Graphics API: false
      * Graphics APIs: OpenGLES3, OpenGLES2
 
-     * **iOS**
+ * **iOS**
      * Auto Graphics API: true
 
 5. In _C:\Projects\React\react-native-unity-view-test\ReactNativeTest\android\build.gradle_
@@ -118,5 +118,5 @@ const styles = StyleSheet.create({
   },
 });
 ```
-* **If changes are made in Unity, I had to delete the UnityExport folder and export again using `ReactNative => Export Android`. 
-If changes are made in App.js, rebuild the app using `npm react-native run-android`**
+* **If changes are made in Unity, I had to delete the UnityExport folder and export again using `ReactNative => Export Android`.** 
+* **If changes are made in App.js, rebuild the app using `npm react-native run-android`**
