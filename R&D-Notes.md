@@ -74,7 +74,8 @@ Had to set the minimum SDK to 19 to match that of Unity (will this have conseque
 Export the Unity Project using ReactNative => Export Android
 
 * Replaced the App.js script with the following to get UnityView to run
-`import React from 'react';
+`
+import React from 'react';
 import {
   SafeAreaView,
   StyleSheet,
