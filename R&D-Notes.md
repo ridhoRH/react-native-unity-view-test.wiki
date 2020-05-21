@@ -46,14 +46,14 @@ At this point I plugged my phone in and checked that Android Studio is detecting
 `yarn add @asmadsen/react-native-unity-view`
 
 * Created a new unity folder to house the UnityProject
-`.
+```.
 ├── android
 ├── ios
 ├── unity
 │   └── <Your Unity Project>    // Example: UnityProject
 ├── node_modules
 ├── package.json
-└── README.md`
+└── README.md```
 
 * Copied Build.cs and XCodePostBuild.cs from react-native-unity-view and placed them in unity/<Your Unity Project>/Assets/Scripts/Editor/
 
@@ -74,7 +74,7 @@ Had to set the minimum SDK to 19 to match that of Unity (will this have conseque
 Export the Unity Project using ReactNative => Export Android
 
 * Replaced the App.js script with the following to get UnityView to run
-`
+```
 import React from 'react';
 import {
   SafeAreaView,
@@ -110,5 +110,5 @@ const styles = StyleSheet.create({
     color: Colors.black,
   },
 });
-`
+```
 * **If changes are made in Unity, have to delete the UnityExport folder and export again using  ReactNative => Export Android. If changes are made in App.js, rebuild the app using `npm react-native run-android`**
