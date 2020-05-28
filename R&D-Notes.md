@@ -1,6 +1,7 @@
 ## React Native App
 [I followed the instruction on React Native website for the basic setup](https://reactnative.dev/docs/environment-setup)
-Select the React Native CLI Quickstart instructions, choose the correct OS and target.
+
+* Select the React Native CLI Quickstart instructions, choose the correct OS and target.
 
 ### Android Setup (on Windows)
 These instructions can be found by selecting the Android setup for Windows OS.
