@@ -135,3 +135,13 @@ Add the following line under dependencies.
 
 ## Adding Lottie to React Native
  [Following instructions here](https://github.com/react-native-community/lottie-react-native)
+
+Ran
+```
+npm i --save lottie-react-native
+npm i --save lottie-ios@3.1.3
+```
+
+https://airbnb.io/lottie/#/react-native
+
+
