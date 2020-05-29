@@ -82,7 +82,9 @@ Once that was installed, I got the `react-native-unity-view` project by running:
 5. In _C:\Projects\React\react-native-unity-view-test\ReactNativeTest\android\build.gradle_
 Had to set the minimum SDK to 19 to match that of Unity (will this have consequences down the line?)
 
-6. Export the Unity Project using `ReactNative => Export Android`
+6. Export the Unity Project 
+* using `ReactNative => Export Android`
+* or `ReactNative => Export iOS`
 
 7. Replaced the App.js script with the following to get UnityView to run
 ```
