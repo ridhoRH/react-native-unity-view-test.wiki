@@ -26,6 +26,9 @@ These instructions can be found by selecting the Android setup for Windows OS.
 
 7. Add platform-tools (found inside the Android SDK folder) to Path (in Environment Variables)
 
+### iOS Setup (on Mac)
+These instructions can be found by selecting the iOS setup for macOS.
+
 ### Creating a new application
 
 1. React Native has a built-in command line interface, which you can use to generate a new project. You can access it without installing anything globally using npx, which ships with Node.js
