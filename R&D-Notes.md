@@ -137,7 +137,8 @@ Add the following line under dependencies.
 **Note: UnityExport/build.gradle  gets regenerated when unity is re-exported for react-native-unity-view.** 
 
 ## Adding Lottie to React Native
- [Following instructions here](https://github.com/react-native-community/lottie-react-native)
+ [Following instructions here](https://github.com/react-native-community/lottie-react-native) and [here](
+https://airbnb.io/lottie/#/react-native)
 
 Ran
 ```
@@ -145,6 +146,24 @@ npm i --save lottie-react-native
 npm i --save lottie-ios@3.1.3
 ```
 
-https://airbnb.io/lottie/#/react-native
+Firstly tried to native-link automagically by using:
+`react-native link lottie-react-native`
+
+App was crashing so had to do the following:
+
+1. in `android/app/src/main/java/com/reactnativetest/MainApplication.java`
+
+     * add `import com.airbnb.android.react.lottie.LottiePackage;` on the imports section
+     * add `packages.add(new LottiePackage());` in `List<ReactPackage> getPackages();` 
+
+2. in `android/app/build.gradle` 
+     * add `implementation project(':lottie-react-native')` in the dependencies block
+
+3. in `android/settings.gradle`
+     * add:
+
+```include ':lottie-react-native'
+project(':lottie-react-native').projectDir = new File(rootProject.projectDir, '../node_modules/lottie-react-native/src/android')```
+
 
 
