@@ -48,6 +48,7 @@ These instructions can be found by selecting the Android setup for Windows OS.
 [Followed instructions on the github readme to get unity view working in React Native](https://github.com/asmadsen/react-native-unity-view)
 
 1. Installed yarn (different installation process depending on OS)
+
 Once that was installed, I got the `react-native-unity-view` project by running:
 `yarn add @asmadsen/react-native-unity-view`
 
