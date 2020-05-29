@@ -162,8 +162,8 @@ App was crashing so had to do the following:
 3. in `android/settings.gradle`
      * add:
 
-`include ':lottie-react-native'`
-`project(':lottie-react-native').projectDir = new File(rootProject.projectDir, '../node_modules/lottie-react-native/src/android')`
+```include ':lottie-react-native'
+project(':lottie-react-native').projectDir = new File(rootProject.projectDir, '../node_modules/lottie-react-native/src/android')``` 
 
 Finally, went to `android/build.gradle` and make sure it has :
 
